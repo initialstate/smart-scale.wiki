@@ -81,4 +81,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from your scale.
 
-[<< Part 2: Hardware Tweaks](Part-2.-Hardware-Tweaks) - [Part 3: Account Setup >>](Part-3.-Account-Setup)
+[<< Part 2: Hardware Tweaks](Part-2.-Hardware-Tweaks) - [Part 3: The Final Script >>](Part-3.-The-Final-Script)
