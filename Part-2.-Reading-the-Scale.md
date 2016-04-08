@@ -3,7 +3,7 @@ It is time to connect our Wii Balance Board to our Raspberry Pi. We will do this
 ```
 $ cd ~
 $ git clone https://github.com/InitialState/smart-scale.git 
-loning into 'smart-scale'...
+cloning into 'smart-scale'...
 remote: Counting objects: 14, done.
 remote: Compressing objects: 100% (12/12), done.
 remote: Total 14 (delta 1), reused 8 (delta 0), pack-reused 0
