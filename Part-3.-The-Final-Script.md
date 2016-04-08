@@ -34,7 +34,7 @@ Once you have specified each parameter in this section and saved your changes, y
 
 - At the start of the script, you will be asked to pair your Wii Balance Board with your Raspberry Pi. Use the lever that you hacked together in section [Part 2: Hardware Tweaks](Part-2.-Hardware-Tweaks) to press the sync button when prompted.
 - Once the script is running, step on the Wii Board to begin measuring your weight. After a 4-5 seconds, your weight will be automatically sent to your Initial State account.
-- After we setup SMS notifications (a couple steps ahead), you will receive a text message soon after your measurement. 
+- After we setup SMS notifications (in a couple of steps), you will receive a text message soon after your measurement. 
 
 
 Run the script to start the magic.
