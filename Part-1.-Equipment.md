@@ -1,3 +1,5 @@
+![Equipment](https://github.com/InitialState/smart-scale/wiki/img/wii-rpi3.jpg)
+
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
 - **Raspberry Pi 3* with a SD card and Power Supply**
