@@ -19,6 +19,8 @@ We are going to follow the Trigger notification setup process outlined at http:/
 
 Your trigger is now live and will fire when the condition is met. Click done to return to the main screen.
 
+![Messages](https://github.com/InitialState/smart-scale/wiki/img/sms.jpg)
+
 Once setup is complete, you will get a SMS every time you weigh yourself that contains your weight, how much you weight changed since the last measurement, and a random joke / insult / compliment.  
 
 [<< Part 3: Dashboard](Part-3.-Dashboard) - [Part 4: Conclusions >>](Part-4.-Conclusions)
