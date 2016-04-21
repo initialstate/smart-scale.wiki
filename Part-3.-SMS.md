@@ -6,7 +6,7 @@ Let's create a SMS alert whenever the scale takes a weight measurement.
 
 We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
 
-1. Make sure your beer data bucket is loaded.
+1. Make sure your weight history data bucket is loaded.
 2. Click on the bucket's settings in the data shelf (under its name).
 3. Click on the Triggers tab.
 4. Select the data stream to trigger on (you can use the drop-down list to select from existing streams once a data bucket has loaded or you can type in the stream name/key manually; *note Safari does not support HTML5 dropdown lists). In my example screenshot above, I selected "Update".
