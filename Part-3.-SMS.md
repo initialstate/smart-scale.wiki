@@ -2,8 +2,6 @@
 
 Let's create a SMS alert whenever the scale takes a weight measurement.  
 
-> _*Trigger notifications are currently in Alpha. Email support@initialstate.com for an invitation to be a part of the Trigger development experience._
-
 We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
 
 1. Make sure your weight history data bucket is loaded.
