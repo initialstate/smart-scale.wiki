@@ -1,6 +1,5 @@
 #A Hackable, Weight Tracking, Text Messaging Scale with a Sense of Humor
 
-[![Intro Movie Thumbnail](https://github.com/InitialState/wunderground-sensehat/wiki/img/WeatherDashboardIntroThumb.jpg)](https://youtu.be/n-Dx6FE0VnQ)
 
 ![Smart Scale Hero](https://github.com/InitialState/smart-scale/wiki/img/smart-scale.jpg)
 
