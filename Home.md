@@ -1,6 +1,6 @@
 #A Hackable, Weight Tracking, Text Messaging Scale with a Sense of Humor
 
-[![Intro Movie Thumbnail](https://github.com/InitialState/smart-scale/wiki/img/playbutton.jpg)](https://www.youtube.com/watch?v=_GMWg2OOVuQ)
+[![Intro Movie Thumbnail](https://github.com/InitialState/smart-scale/wiki/img/PlayButton.jpg)](https://www.youtube.com/watch?v=_GMWg2OOVuQ)
 
 Are you tired of staring at that stupid, soulless, bearer of bad news bathroom scale every morning? The one that you often say "I hate you" to as if it might hear you and give a damn. Why hasn't anyone made a scale that is actually fun to use? It is time to create a scale that is not only smart but has a bit more personality to brighten your day. We are going to build our very own hackable, weight tracking, text messaging bathroom scale that comes with a built-in sense of humor. 
 
