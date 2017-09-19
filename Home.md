@@ -1,4 +1,4 @@
-#A Hackable, Weight Tracking, Text Messaging Scale with a Sense of Humor
+# A Hackable, Weight Tracking, Text Messaging Scale with a Sense of Humor
 
 [![Intro Movie Thumbnail](https://github.com/initialstate/smart-scale/blob/master/PlayButton.jpg)](https://www.youtube.com/watch?v=_GMWg2OOVuQ)
 
