@@ -11,7 +11,7 @@ We are going to follow the Trigger notification setup process outlined [here](ht
 5. Select the conditional operator, in this case 'match'.
 6. Select the Trigger value that will trigger an action (manually type in the desired value). Type in lb if you are not using metric units or type in kg if you are using metric units. Whenever the stream "Update" contains "lb" (or "kg"), you will get a text message notification.
 7. Click the '+' button to add the Trigger condition.
-8. Entery your email address or phone number in the "Contacts to notify" field. 
+8. Enter your email address or phone number in the "Contacts to notify" field. 
 9. Click the '+' button to add the contact information.
 10. Input any verification code if adding a new phone number to complete setup.
 11. Click the Done button at the bottom to return to the main screen.
