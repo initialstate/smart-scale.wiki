@@ -2,14 +2,14 @@
 
 [![Intro Movie Thumbnail](https://github.com/initialstate/smart-scale/blob/master/PlayButton.jpg)](https://www.youtube.com/watch?v=_GMWg2OOVuQ)
 
-Are you tired of staring at that stupid, soulless, bearer of bad news bathroom scale every morning? The one that you often say "I hate you" to as if it might hear you and give a damn. Why hasn't anyone made a scale that is actually fun to use? It is time to create a scale that is not only smart but has a bit more personality to brighten your day. We are going to build our very own hackable, weight tracking, text messaging bathroom scale that comes with a built-in sense of humor. 
+Are you tired of staring at that boring, old, bearer of bad news bathroom scale every morning? The one that you often say "I hate you" to as if it might hear you and actually care. Why hasn't anyone made a scale that is actually fun or motivating to use? It is time to create a scale that is not only smart but has a bit more personality to brighten your day. We are going to build our very own hackable, weight tracking, text messaging bathroom scale that comes with a built-in sense of humor. 
 
 This is a fun, easy project that combines a Wii balance board, a [Raspberry Pi](http://www.raspberrypi.org), and an online data analytics platform ([https://www.initialstate.com](https://www.initialstate.com/?utm_source=github&utm_medium=github&utm_campaign=smartscale)) to create a web-connected scale controlled by a Python script you can hack. 
 
 ```
 Project level: Beginner
 Approximate time to complete: 20 minutes
-Fun factor: Immeasurable ... seriously, this is really fun
+Fun factor: Immeasurable
 ```
 
 In this step-by-step tutorial, you will:
