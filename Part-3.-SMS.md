@@ -2,7 +2,7 @@
 
 Let's create a SMS alert whenever the scale takes a weight measurement.  
 
-We are going to follow the Trigger notification setup process outlined ([here] (https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger)). 
+We are going to follow the Trigger notification setup process outlined [here](https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger). 
 
 1. Make sure your weight history data bucket is loaded.
 2. Click on the bucket's settings in the data shelf (under its name).
