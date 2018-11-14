@@ -11,6 +11,6 @@ Here is a list of all the equipment that we will be using in this tutorial with 
 - **3/8" Felt Pads** (https://init.st/8gywmjj)
 - **Pencil** (I'm not giving you a link to where to buy a pencil ... you should own one of these)
 
-Note: If you have a Raspberry Pi 1 or 2, you will need a bluetooth adapter (example: https://init.st/7y3bcoe)
+Note: If you have a Raspberry Pi 1 or 2, you will need a bluetooth adapter (https://init.st/7y3bcoe)
 
 [<< Introduction](home) - [Part 2: A Wii Balance Board Scale >>](Part-2.-Wii-Balance-Board-Scale)
