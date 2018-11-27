@@ -59,7 +59,7 @@ $ nano is_example.py
 
 On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
 
-![Access Keys](https://github.com/InitialState/beerfridge/wiki/img/access-keys.png)
+<img width="816" alt="screen shot 2018-11-27 at 12 03 47 pm" src="https://user-images.githubusercontent.com/43038812/49101902-fc521f00-f23c-11e8-802f-a9954431aa64.png">
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
