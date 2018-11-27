@@ -59,7 +59,9 @@ $ nano is_example.py
 
 On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “My Settings”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
 
+
 <img width="816" alt="screen shot 2018-11-27 at 12 03 47 pm" src="https://user-images.githubusercontent.com/43038812/49101902-fc521f00-f23c-11e8-802f-a9954431aa64.png">
+
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
@@ -73,11 +75,11 @@ $ python is_example.py
 ### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Python Stream Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream.png)
+<img width="1212" alt="screen shot 2018-11-27 at 1 00 03 pm" src="https://user-images.githubusercontent.com/43038812/49104763-691ce780-f244-11e8-9107-5ebe75576654.png">
 
 You will want to step through the Waves tutorial to familiarize yourself with how to use this data visualization tool. Next, view the data in Tiles to see this same data in dashboard form. 
 
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
+<img width="1659" alt="screen shot 2018-11-27 at 12 11 06 pm" src="https://user-images.githubusercontent.com/43038812/49104618-03c8f680-f244-11e8-917b-e6a48e781fd1.png">
 
 You are now ready to start streaming real data from your scale.
 
