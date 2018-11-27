@@ -1,5 +1,4 @@
-![Alert Setup](https://github.com/InitialState/smart-scale/wiki/img/triggers.jpg)
-
+<img width="1405" alt="screen shot 2018-11-27 at 1 47 42 pm" src="https://user-images.githubusercontent.com/43038812/49107349-14309f80-f24b-11e8-9e5a-e278196a0fc1.png">
 Let's create a SMS alert whenever the scale takes a weight measurement.  
 
 We are going to follow the Trigger notification setup process outlined [here](https://support.initialstate.com/hc/en-us/articles/360002992031-Adding-a-Trigger?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Smart%20Scale%20-%20%5BFUS%5D). 
